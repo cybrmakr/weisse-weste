@@ -1,8 +1,11 @@
-node_modules
-.vercel
-.grok
-.tanstack
-dist
+node_modules/
+dist/
+.output/
+.nitro/
+.vercel/
+.tanstack/
+.grok/
 .env
 .env.*
 *.log
+.DS_Store

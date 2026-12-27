@@ -1,16 +1,17 @@
 # Der Hacker mit der weißen Weste
 
-Lead-Seite für den Mittelstand. Oliver Maicher, alpha:soft.
+Lead-Seite für den KI-Pentest von Oliver Maicher (alpha:soft).
 
 ## Hosting
 
-Das ist eine Server-App (TanStack Start). GitHub Pages kann sie nicht ausliefern.
+TanStack Start, Nitro-Preset `vercel`. GitHub Pages kann diese App nicht ausliefern.
 
-Zum Veröffentlichen das Repository in Vercel importieren. Der Build ist dafür vorbereitet (`vercel.json`, Nitro).
+Zum Veröffentlichen das Repository in Vercel importieren. Der Build ist `npm run build`. `vercel.json` setzt das Install-Kommando.
 
-```bash
-npm install
-npm run build
-```
+## Bilder und Musterbericht
 
-Formulare gehen an den bestehenden Server auf ai.olivermaicher.eu.
+Portrait, Weste, Share-Bild und Musterbericht liegen als Base64 unter `assets-b64/`. `npm run build` schreibt sie vor dem Vite-Build nach `public/`.
+
+## Formulare
+
+Beide Formulare senden per POST an den bestehenden Server. Der Submit-Button wird dabei nicht deaktiviert, sonst bricht der Browser den Versand ab.
