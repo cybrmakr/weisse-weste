@@ -1,0 +1,53 @@
+@import "tailwindcss";
+
+@theme inline {
+  --color-bg: var(--bg);
+  --color-fg: var(--fg);
+  --color-muted: var(--muted);
+  --color-accent: var(--accent);
+  --color-accent-fg: var(--accent-fg);
+  --color-surface: var(--surface);
+  --color-line: var(--line);
+  --color-pink: #f9315f;
+  --color-pink-deep: #9e1238;
+  --color-ink: #1c1216;
+  --color-paper: #fff7f5;
+  --font-sans: "Source Sans 3", "Segoe UI", sans-serif;
+  --font-papier: "IBM Plex Sans", "Segoe UI", sans-serif;
+}
+
+:root {
+  --bg: #fff7f5;
+  --fg: #1c1216;
+  --muted: #5e4550;
+  --accent: #9e1238;
+  --accent-fg: #fff7f5;
+  --surface: #ffffff;
+  --line: #f0d4db;
+}
+
+@layer base {
+  button:not(:disabled),
+  [role="button"]:not(:disabled) {
+    cursor: pointer;
+  }
+
+  body {
+    margin: 0;
+    background: var(--bg);
+    color: var(--fg);
+  }
+
+  :focus-visible {
+    outline: 2px solid #9e1238;
+    outline-offset: 3px;
+  }
+}
+
+.hp {
+  position: absolute;
+  left: -9999px;
+  height: 0;
+  width: 0;
+  overflow: hidden;
+}
